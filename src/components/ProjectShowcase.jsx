@@ -1,4 +1,4 @@
-import { useMemo, useState } from 'react';
+import { useEffect, useMemo, useState } from 'react';
 import { m, AnimatePresence } from 'framer-motion';
 import { ArrowUpRight, ExternalLink, RefreshCw, Sparkles, X, Radio, Code2 } from 'lucide-react';
 import { GitHubMark, DevpostMark } from './BrandIcons';
@@ -52,6 +52,29 @@ function ProjectCover({ project }) {
 export default function ProjectShowcase({ projects, syncing, source, syncedAt, refresh }) {
   const [filter, setFilter] = useState('Featured');
   const [selected, setSelected] = useState(null);
+
+  // Lock background page & pause Lenis whenever Case Study modal is open
+  useEffect(() => {
+    if (!selected) return;
+
+    const prevHtmlOverflow = document.documentElement.style.overflow;
+    const prevBodyOverflow = document.body.style.overflow;
+    document.documentElement.style.overflow = 'hidden';
+    document.body.style.overflow = 'hidden';
+    window.__lenis?.stop();
+
+    const onKeyDown = (e) => {
+      if (e.key === 'Escape') setSelected(null);
+    };
+    window.addEventListener('keydown', onKeyDown);
+
+    return () => {
+      document.documentElement.style.overflow = prevHtmlOverflow;
+      document.body.style.overflow = prevBodyOverflow;
+      window.__lenis?.start();
+      window.removeEventListener('keydown', onKeyDown);
+    };
+  }, [selected]);
 
   const visibleProjects = useMemo(() => {
     if (filter === 'All') return projects;
@@ -233,6 +256,7 @@ export default function ProjectShowcase({ projects, syncing, source, syncedAt, r
             animate={{ opacity: 1 }}
             exit={{ opacity: 0 }}
             onClick={() => setSelected(null)}
+            data-lenis-prevent
             className="fixed inset-0 z-[80] flex items-end justify-center bg-black/75 p-0 backdrop-blur-md sm:items-center sm:p-6"
           >
             <m.div
@@ -241,18 +265,21 @@ export default function ProjectShowcase({ projects, syncing, source, syncedAt, r
               exit={{ y: 48, opacity: 0, scale: 0.96 }}
               transition={{ type: 'spring', stiffness: 360, damping: 32 }}
               onClick={(e) => e.stopPropagation()}
-              className="glass-strong relative max-h-[88svh] w-full max-w-2xl overflow-y-auto rounded-t-3xl border border-white/15 shadow-2xl sm:rounded-3xl"
+              data-lenis-prevent
+              data-lenis-prevent-wheel
+              data-lenis-prevent-touch
+              className="glass-strong relative max-h-[88svh] w-full max-w-2xl overflow-y-auto overscroll-contain rounded-t-3xl border border-white/15 shadow-2xl sm:rounded-3xl"
             >
               <button
                 type="button"
                 aria-label="Close modal"
                 onClick={() => setSelected(null)}
-                className="absolute right-3 top-3 z-20 flex h-9 w-9 items-center justify-center rounded-full bg-black/70 text-white backdrop-blur hover:bg-white/20"
+                className="fixed right-4 top-4 z-30 flex h-9 w-9 items-center justify-center rounded-full border border-white/20 bg-black/80 text-white backdrop-blur transition-colors hover:bg-white/25 sm:sticky sm:float-right sm:mr-3 sm:mt-3 sm:-mb-12"
               >
                 <X className="h-4 w-4" />
               </button>
 
-              <div className="relative aspect-[16/9] w-full overflow-hidden bg-slate-900">
+              <div className="relative aspect-[16/9] w-full overflow-hidden bg-slate-900 sm:aspect-[16/8.2]">
                 <ProjectCover project={selected} />
                 <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-[#0A0C14] via-transparent to-transparent" />
               </div>
