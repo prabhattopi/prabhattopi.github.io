@@ -1,0 +1,111 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="800" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#090b0f"/>
+      <stop offset="100%" stop-color="#111722"/>
+    </linearGradient>
+    <linearGradient id="belt" x1="0" y1="220" x2="0" y2="620" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#151b26"/>
+      <stop offset="50%" stop-color="#1f2735"/>
+      <stop offset="100%" stop-color="#141922"/>
+    </linearGradient>
+    <linearGradient id="beam" x1="650" y1="0" x2="730" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#f59e0b" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#f59e0b" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#f59e0b" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="redGlow" x="-40%" y="-40%" width="180%" height="180%">
+      <feDropShadow dx="0" dy="0" stdDeviation="12" flood-color="#ef4444" flood-opacity="0.65"/>
+    </filter>
+    <filter id="amberGlow" x="-40%" y="-40%" width="180%" height="180%">
+      <feDropShadow dx="0" dy="0" stdDeviation="8" flood-color="#f59e0b" flood-opacity="0.45"/>
+    </filter>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1200" height="800" fill="url(#bg)"/>
+
+  <!-- Subtle Conveyor Belt Graphic -->
+  <rect x="0" y="340" width="1200" height="330" fill="url(#belt)"/>
+  <rect x="0" y="328" width="1200" height="14" fill="#2a3446"/>
+  <rect x="0" y="668" width="1200" height="14" fill="#2a3446"/>
+  <g stroke="#94a3b8" stroke-opacity="0.1" stroke-width="6">
+    <path d="M60 348 L120 505 L60 662"/>
+    <path d="M210 348 L270 505 L210 662"/>
+    <path d="M360 348 L420 505 L360 662"/>
+    <path d="M510 348 L570 505 L510 662"/>
+    <path d="M660 348 L720 505 L660 662"/>
+    <path d="M810 348 L870 505 L810 662"/>
+    <path d="M960 348 L1020 505 L960 662"/>
+    <path d="M1110 348 L1170 505 L1110 662"/>
+  </g>
+
+  <!-- Optical Scan Laser Bar -->
+  <rect x="650" y="340" width="80" height="330" fill="url(#beam)"/>
+  <line x1="690" y1="340" x2="690" y2="670" stroke="#f59e0b" stroke-opacity="0.55" stroke-width="2"/>
+
+  <!-- Cardboard Box (CLEAN) -->
+  <g transform="translate(150 435) rotate(-8)">
+    <rect x="0" y="0" width="145" height="145" rx="6" fill="#9d7651" stroke="#6c4e32" stroke-width="3"/>
+    <rect x="0" y="58" width="145" height="28" fill="#c9a87a"/>
+  </g>
+  <rect x="132" y="418" width="180" height="180" stroke="#10b981" stroke-width="2.5" fill="#10b981" fill-opacity="0.06"/>
+  <rect x="132" y="388" width="102" height="28" rx="5" fill="#10b981"/>
+  <text x="145" y="407" fill="#052e16" font-family="system-ui, sans-serif" font-weight="800" font-size="14">CLEAN 96%</text>
+
+  <!-- Tangler Film Bag (WARNING) -->
+  <g transform="translate(420 455)">
+    <path d="M15 20 C45 -18, 125 -8, 138 42 C148 92, 92 128, 36 112 C-8 100, -10 48, 15 20 Z" fill="#cbd5e1" fill-opacity="0.32" stroke="#fbbf24" stroke-opacity="0.7" stroke-width="2"/>
+  </g>
+  <rect x="405" y="438" width="175" height="145" stroke="#f59e0b" stroke-width="2.5" fill="#f59e0b" fill-opacity="0.07" filter="url(#amberGlow)"/>
+  <rect x="405" y="408" width="128" height="28" rx="5" fill="#f59e0b"/>
+  <text x="418" y="427" fill="#18181b" font-family="system-ui, sans-serif" font-weight="800" font-size="14">TANGLER 84%</text>
+
+  <!-- Swollen Li-ion Pouch Cell (CRITICAL) -->
+  <g transform="translate(765 430) rotate(5)">
+    <rect x="18" y="0" width="22" height="20" fill="#d97706"/>
+    <rect x="86" y="0" width="22" height="20" fill="#94a3b8"/>
+    <rect x="0" y="16" width="126" height="142" rx="10" fill="#cbd5e1" stroke="#ef4444" stroke-width="3"/>
+    <rect x="16" y="64" width="94" height="44" rx="6" fill="#dc2626"/>
+    <text x="63" y="94" text-anchor="middle" fill="#fef2f2" font-family="system-ui, sans-serif" font-weight="900" font-size="24">Li+</text>
+  </g>
+  <rect x="742" y="416" width="176" height="190" stroke="#ef4444" stroke-width="3" fill="#ef4444" fill-opacity="0.12" filter="url(#redGlow)"/>
+  <rect x="742" y="382" width="124" height="32" rx="5" fill="#ef4444"/>
+  <text x="756" y="403" fill="#090b0f" font-family="system-ui, sans-serif" font-weight="900" font-size="15">LI-ION 94%</text>
+
+  <!-- Corner Brackets on Li-ion Box -->
+  <path d="M742 440 V416 H766 M894 416 H918 V440 M918 582 V606 H894 M766 606 H742 V582" stroke="#fca5a5" stroke-width="4" stroke-linecap="square"/>
+
+  <!-- Top Branding Header -->
+  <rect x="64" y="58" width="60" height="60" rx="14" fill="#171e2b" stroke="#f59e0b" stroke-width="3"/>
+  <path d="M94 70 L78 78 V90 C78 100 85 109 94 111 C103 109 110 100 110 90 V78 Z" fill="#f59e0b" fill-opacity="0.2" stroke="#f59e0b" stroke-width="2.5"/>
+  <path d="M94 82 V94" stroke="#ef4444" stroke-width="3.5" stroke-linecap="round"/>
+  <circle cx="94" cy="101" r="2.2" fill="#ef4444"/>
+
+  <text x="144" y="99" fill="#ffffff" font-family="system-ui, -apple-system, sans-serif" font-weight="900" font-size="52" letter-spacing="-1">Pyro<tspan fill="#f59e0b">Watch</tspan></text>
+  <rect x="424" y="69" width="278" height="34" rx="17" fill="#f59e0b" fill-opacity="0.14" stroke="#f59e0b" stroke-opacity="0.45"/>
+  <text x="444" y="91" fill="#fcd34d" font-family="system-ui, sans-serif" font-weight="700" font-size="13" letter-spacing="1.2">ARBITER HACKS V1 · RETHINKING WASTE</text>
+
+  <text x="66" y="176" fill="#e4e4e7" font-family="system-ui, sans-serif" font-weight="700" font-size="30">Browser-Edge AI Early-Warning Engine for Recycling Lines</text>
+  <text x="66" y="218" fill="#94a3b8" font-family="system-ui, sans-serif" font-weight="500" font-size="20">Detect hidden Li-ion batteries, pressurized cans &amp; tanglers before fires or jams strike.</text>
+
+  <!-- Tech Pills -->
+  <g font-family="ui-monospace, Menlo, monospace" font-size="14" font-weight="600">
+    <rect x="66" y="252" width="166" height="34" rx="8" fill="#131a26" stroke="#2f384a"/>
+    <text x="84" y="274" fill="#38bdf8">MediaPipe INT8</text>
+    <rect x="246" y="252" width="194" height="34" rx="8" fill="#131a26" stroke="#2f384a"/>
+    <text x="264" y="274" fill="#34d399">Transformers.js v4</text>
+    <rect x="454" y="252" width="154" height="34" rx="8" fill="#131a26" stroke="#2f384a"/>
+    <text x="472" y="274" fill="#fbbf24">DuckDB-WASM</text>
+    <rect x="622" y="252" width="156" height="34" rx="8" fill="#131a26" stroke="#2f384a"/>
+    <text x="640" y="274" fill="#f87171">86 ms · 13 FPS</text>
+    <rect x="792" y="252" width="174" height="34" rx="8" fill="#131a26" stroke="#2f384a"/>
+    <text x="810" y="274" fill="#e4e4e7">Zero Server GPU</text>
+  </g>
+
+  <!-- Footer -->
+  <text x="66" y="742" fill="#64748b" font-family="ui-monospace, Menlo, monospace" font-size="14">React 19 · Vite 8 · Tailwind v4 · Strict TypeScript · YOLO11n→ONNX Pipeline · MIT</text>
+  <rect x="920" y="720" width="214" height="34" rx="17" fill="#ef4444" fill-opacity="0.18" stroke="#ef4444" stroke-opacity="0.6"/>
+  <circle cx="944" cy="737" r="5" fill="#ef4444"/>
+  <text x="958" y="742" fill="#fecaca" font-family="system-ui, sans-serif" font-weight="800" font-size="13" letter-spacing="1">EMERGENCY STOP</text>
+</svg>

@@ -1,0 +1,312 @@
+{
+  "syncedAt": "2026-12-30T08:30:02.561Z",
+  "profile": {
+    "publicRepos": 264,
+    "followers": 282,
+    "following": 425,
+    "bio": "Hello everyone I am a full Stack developer. I love to solve problems of DSA. I am also a true Lord Krishna fan"
+  },
+  "languages": [
+    {
+      "name": "TypeScript",
+      "count": 29
+    },
+    {
+      "name": "Python",
+      "count": 5
+    },
+    {
+      "name": "JavaScript",
+      "count": 2
+    },
+    {
+      "name": "Jac",
+      "count": 1
+    },
+    {
+      "name": "CSS",
+      "count": 1
+    }
+  ],
+  "leetcode": {
+    "username": "pRAIOEWJRLKSDJFSDJIOFS",
+    "ranking": 100801,
+    "totalSolved": 709,
+    "totalQuestions": 4157,
+    "easySolved": 462,
+    "easyTotal": 983,
+    "mediumSolved": 202,
+    "mediumTotal": 2168,
+    "hardSolved": 45,
+    "hardTotal": 1006,
+    "streak": 154,
+    "activeDays": 225,
+    "submissions": 1447
+  },
+  "recentAdditions": [
+    {
+      "id": "gh-alarm-cli",
+      "title": "Alarm Cli",
+      "subtitle": "Open-source Python project pushed directly from GitHub",
+      "category": "AI & Agents",
+      "hackathon": "Auto-Synced · GitHub",
+      "problem": "Built and shipped directly to GitHub by Prabhat Ranjan Singh.",
+      "solution": "Explore the full source code, commit history, and implementation details in the repository.",
+      "impact": "0 stars · 0 forks · Updated 2026-12-16",
+      "tech": [
+        "Python"
+      ],
+      "image": null,
+      "accent": "amber",
+      "github": "https://github.com/prabhattopi/alarm-cli",
+      "live": null,
+      "devpost": null,
+      "featured": false,
+      "autoSynced": true,
+      "stars": 0,
+      "pushedAt": "2026-12-16"
+    },
+    {
+      "id": "gh-qnx-lens",
+      "title": "Qnx Lens",
+      "subtitle": "Open-source Python project pushed directly from GitHub",
+      "category": "AI & Agents",
+      "hackathon": "Auto-Synced · GitHub",
+      "problem": "Built and shipped directly to GitHub by Prabhat Ranjan Singh.",
+      "solution": "Explore the full source code, commit history, and implementation details in the repository.",
+      "impact": "0 stars · 0 forks · Updated 2026-12-14",
+      "tech": [
+        "Python"
+      ],
+      "image": null,
+      "accent": "amber",
+      "github": "https://github.com/prabhattopi/qnx-lens",
+      "live": null,
+      "devpost": null,
+      "featured": false,
+      "autoSynced": true,
+      "stars": 0,
+      "pushedAt": "2026-12-14"
+    },
+    {
+      "id": "gh-five-vaults",
+      "title": "Five Vaults",
+      "subtitle": "Open-source TypeScript project pushed directly from GitHub",
+      "category": "AI & Agents",
+      "hackathon": "Auto-Synced · GitHub",
+      "problem": "Built and shipped directly to GitHub by Prabhat Ranjan Singh.",
+      "solution": "Explore the full source code, commit history, and implementation details in the repository.",
+      "impact": "0 stars · 0 forks · Updated 2026-12-09",
+      "tech": [
+        "TypeScript"
+      ],
+      "image": null,
+      "accent": "cyan",
+      "github": "https://github.com/prabhattopi/five-vaults",
+      "live": null,
+      "devpost": null,
+      "featured": false,
+      "autoSynced": true,
+      "stars": 0,
+      "pushedAt": "2026-12-09"
+    },
+    {
+      "id": "gh-micro-cfo",
+      "title": "Micro Cfo",
+      "subtitle": "Open-source TypeScript project pushed directly from GitHub",
+      "category": "3D & Web",
+      "hackathon": "Auto-Synced · GitHub",
+      "problem": "Built and shipped directly to GitHub by Prabhat Ranjan Singh.",
+      "solution": "Explore the full source code, commit history, and implementation details in the repository.",
+      "impact": "0 stars · 0 forks · Updated 2026-11-26",
+      "tech": [
+        "TypeScript"
+      ],
+      "image": null,
+      "accent": "cyan",
+      "github": "https://github.com/prabhattopi/micro-cfo",
+      "live": "https://micro-cfo-two.vercel.app",
+      "devpost": null,
+      "featured": false,
+      "autoSynced": true,
+      "stars": 0,
+      "pushedAt": "2026-11-26"
+    },
+    {
+      "id": "gh-shadow-honeypot",
+      "title": "Shadow Honeypot",
+      "subtitle": "Open-source Python project pushed directly from GitHub",
+      "category": "AI & Agents",
+      "hackathon": "Auto-Synced · GitHub",
+      "problem": "Built and shipped directly to GitHub by Prabhat Ranjan Singh.",
+      "solution": "Explore the full source code, commit history, and implementation details in the repository.",
+      "impact": "0 stars · 0 forks · Updated 2026-11-08",
+      "tech": [
+        "Python"
+      ],
+      "image": null,
+      "accent": "amber",
+      "github": "https://github.com/prabhattopi/shadow-honeypot",
+      "live": null,
+      "devpost": null,
+      "featured": false,
+      "autoSynced": true,
+      "stars": 0,
+      "pushedAt": "2026-11-08"
+    },
+    {
+      "id": "gh-arbitrage-pulse",
+      "title": "Arbitrage Pulse",
+      "subtitle": "Open-source Python project pushed directly from GitHub",
+      "category": "AI & Agents",
+      "hackathon": "Auto-Synced · GitHub",
+      "problem": "Built and shipped directly to GitHub by Prabhat Ranjan Singh.",
+      "solution": "Explore the full source code, commit history, and implementation details in the repository.",
+      "impact": "0 stars · 0 forks · Updated 2026-11-02",
+      "tech": [
+        "Python"
+      ],
+      "image": null,
+      "accent": "amber",
+      "github": "https://github.com/prabhattopi/arbitrage-pulse",
+      "live": null,
+      "devpost": null,
+      "featured": false,
+      "autoSynced": true,
+      "stars": 0,
+      "pushedAt": "2026-11-02"
+    },
+    {
+      "id": "gh-eventglow-ai",
+      "title": "Eventglow Ai",
+      "subtitle": "Open-source TypeScript project pushed directly from GitHub",
+      "category": "AI & Agents",
+      "hackathon": "Auto-Synced · GitHub",
+      "problem": "Built and shipped directly to GitHub by Prabhat Ranjan Singh.",
+      "solution": "Explore the full source code, commit history, and implementation details in the repository.",
+      "impact": "0 stars · 0 forks · Updated 2026-10-27",
+      "tech": [
+        "TypeScript"
+      ],
+      "image": null,
+      "accent": "cyan",
+      "github": "https://github.com/prabhattopi/eventglow-ai",
+      "live": null,
+      "devpost": null,
+      "featured": false,
+      "autoSynced": true,
+      "stars": 0,
+      "pushedAt": "2026-10-27"
+    },
+    {
+      "id": "gh-dermatrack",
+      "title": "Dermatrack",
+      "subtitle": "Open-source TypeScript project pushed directly from GitHub",
+      "category": "AI & Agents",
+      "hackathon": "Auto-Synced · GitHub",
+      "problem": "Built and shipped directly to GitHub by Prabhat Ranjan Singh.",
+      "solution": "Explore the full source code, commit history, and implementation details in the repository.",
+      "impact": "0 stars · 0 forks · Updated 2026-10-24",
+      "tech": [
+        "TypeScript"
+      ],
+      "image": null,
+      "accent": "cyan",
+      "github": "https://github.com/prabhattopi/dermatrack",
+      "live": null,
+      "devpost": null,
+      "featured": false,
+      "autoSynced": true,
+      "stars": 0,
+      "pushedAt": "2026-10-24"
+    },
+    {
+      "id": "gh-codzee-eval-project",
+      "title": "Codzee Eval Project",
+      "subtitle": "Open-source JavaScript project pushed directly from GitHub",
+      "category": "AI & Agents",
+      "hackathon": "Auto-Synced · GitHub",
+      "problem": "Built and shipped directly to GitHub by Prabhat Ranjan Singh.",
+      "solution": "Explore the full source code, commit history, and implementation details in the repository.",
+      "impact": "0 stars · 0 forks · Updated 2026-10-19",
+      "tech": [
+        "JavaScript"
+      ],
+      "image": null,
+      "accent": "cyan",
+      "github": "https://github.com/prabhattopi/codzee-eval-project",
+      "live": null,
+      "devpost": null,
+      "featured": false,
+      "autoSynced": true,
+      "stars": 0,
+      "pushedAt": "2026-10-19"
+    },
+    {
+      "id": "gh-chamagraph-ai",
+      "title": "Chamagraph Ai",
+      "subtitle": "Open-source Jac project pushed directly from GitHub",
+      "category": "AI & Agents",
+      "hackathon": "Auto-Synced · GitHub",
+      "problem": "Built and shipped directly to GitHub by Prabhat Ranjan Singh.",
+      "solution": "Explore the full source code, commit history, and implementation details in the repository.",
+      "impact": "0 stars · 0 forks · Updated 2026-10-17",
+      "tech": [
+        "Jac"
+      ],
+      "image": null,
+      "accent": "cyan",
+      "github": "https://github.com/prabhattopi/chamagraph-ai",
+      "live": null,
+      "devpost": null,
+      "featured": false,
+      "autoSynced": true,
+      "stars": 0,
+      "pushedAt": "2026-10-17"
+    },
+    {
+      "id": "gh-tenant-shield",
+      "title": "Tenant Shield",
+      "subtitle": "Open-source TypeScript project pushed directly from GitHub",
+      "category": "AI & Agents",
+      "hackathon": "Auto-Synced · GitHub",
+      "problem": "Built and shipped directly to GitHub by Prabhat Ranjan Singh.",
+      "solution": "Explore the full source code, commit history, and implementation details in the repository.",
+      "impact": "0 stars · 0 forks · Updated 2026-10-14",
+      "tech": [
+        "TypeScript"
+      ],
+      "image": null,
+      "accent": "cyan",
+      "github": "https://github.com/prabhattopi/tenant-shield",
+      "live": null,
+      "devpost": null,
+      "featured": false,
+      "autoSynced": true,
+      "stars": 0,
+      "pushedAt": "2026-10-14"
+    },
+    {
+      "id": "gh-rxvision-copilot",
+      "title": "Rxvision Copilot",
+      "subtitle": "Open-source JavaScript project pushed directly from GitHub",
+      "category": "AI & Agents",
+      "hackathon": "Auto-Synced · GitHub",
+      "problem": "Built and shipped directly to GitHub by Prabhat Ranjan Singh.",
+      "solution": "Explore the full source code, commit history, and implementation details in the repository.",
+      "impact": "0 stars · 0 forks · Updated 2026-10-12",
+      "tech": [
+        "JavaScript"
+      ],
+      "image": null,
+      "accent": "cyan",
+      "github": "https://github.com/prabhattopi/rxvision-copilot",
+      "live": null,
+      "devpost": null,
+      "featured": false,
+      "autoSynced": true,
+      "stars": 0,
+      "pushedAt": "2026-10-12"
+    }
+  ]
+}

@@ -1,53 +1,73 @@
-import React, { useEffect, useState } from 'react'
-import About from './compnents/about/About'
-import Contact from './compnents/contact/Contact'
-import Experience from './compnents/experience/Experience'
-import Footer from './compnents/footer/Footer'
-import Header from "./compnents/header/Header"
-import Nav from './compnents/nav/Nav'
-import Portfolio from './compnents/portofolio/Portfolio'
-import Services from './compnents/services/Services'
-import Testimonials from './compnents/testimonials/Testimonials'
-import {GitHub} from "./compnents/Calender/GitHub"
-import "./index.css"
-import StickyNav from './compnents/nav/StickyNav'
-const App = () => {
-  const [isVisible, setIsVisible] = useState(false);
-  useEffect(() => {
-    const handleResize = () => {
-      if (window.innerWidth >= 768) {
-        setIsVisible(true);
-      } else {
-        setIsVisible(false);
-      }
-    };
+import { useEffect } from 'react';
+import { LazyMotion, domAnimation, MotionConfig } from 'framer-motion';
+import Lenis from 'lenis';
+import AmbientBackdrop from './components/AmbientBackdrop';
+import Navbar from './components/Navbar';
+import Hero from './components/Hero';
+import ImpactStrip from './components/ImpactStrip';
+import { WorkExperience, AcademicsSection } from './components/StoryTimeline';
+import TechArsenal from './components/TechArsenal';
+import ProjectShowcase from './components/ProjectShowcase';
+import ProofArena from './components/ProofArena';
+import ContactStudio from './components/ContactStudio';
+import { useLiveProjects } from './hooks/useLiveProjects';
 
-    window.addEventListener('resize', handleResize);
-    handleResize(); // Initial check
+export default function App() {
+  const { projects, profile, languages, leetcode, syncedAt, syncing, source, refresh } = useLiveProjects();
+
+  // Silky Lenis inertia scroll on desktop pointers only (keeps native butter momentum on mobile touch!)
+  useEffect(() => {
+    const isCoarse = window.matchMedia('(pointer: coarse)').matches;
+    const reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    if (isCoarse || reduced) return;
+
+    const lenis = new Lenis({
+      duration: 1.05,
+      smoothWheel: true,
+      easing: (t) => Math.min(1, 1.001 - Math.pow(2, -10 * t)),
+    });
+
+    let rafId;
+    const raf = (time) => {
+      lenis.raf(time);
+      rafId = requestAnimationFrame(raf);
+    };
+    rafId = requestAnimationFrame(raf);
 
     return () => {
-      window.removeEventListener('resize', handleResize);
+      cancelAnimationFrame(rafId);
+      lenis.destroy();
     };
   }, []);
+
   return (
- <>
- {isVisible&&<StickyNav/>}
-  <Header/>
-  {!isVisible&&<Nav/>}
-  <About/>
-  <Experience/>
-  {/* <Services/> */}
-  <Portfolio/>
-  {/* <Testimonials/> */}
-  {/* <GitHub/> */}
-  <Contact/>
-  <Footer/>
-
-  
-
-
- </>
-  )
+    <LazyMotion features={domAnimation}>
+      <MotionConfig reducedMotion="user">
+        <AmbientBackdrop />
+        <Navbar />
+        <main className="pb-safe-dock relative">
+          <Hero repoCount={profile.publicRepos || 264} />
+          <ImpactStrip repoCount={profile.publicRepos || 264} leetcodeSolved={leetcode?.totalSolved || 709} />
+          <WorkExperience />
+          <AcademicsSection />
+          <TechArsenal />
+          <ProjectShowcase
+            projects={projects}
+            syncing={syncing}
+            source={source}
+            syncedAt={syncedAt}
+            refresh={refresh}
+          />
+          <ProofArena
+            profile={profile}
+            languages={languages}
+            leetcode={leetcode}
+            projectCount={projects.length}
+            syncedAt={syncedAt}
+          />
+          <ContactStudio />
+        </main>
+      </MotionConfig>
+    </LazyMotion>
+  );
 }
-
-export default App
