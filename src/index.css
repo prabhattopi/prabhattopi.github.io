@@ -34,6 +34,17 @@
     letter-spacing: -0.025em;
   }
 
+  /* Keep Chrome/Edge autofill dark-themed instead of bright white */
+  input:-webkit-autofill,
+  input:-webkit-autofill:hover,
+  input:-webkit-autofill:focus,
+  textarea:-webkit-autofill {
+    -webkit-box-shadow: 0 0 0 1000px #090c14 inset;
+    -webkit-text-fill-color: #f8fafc;
+    caret-color: #22d3ee;
+    transition: background-color 5000s ease-in-out 0s;
+  }
+
   /* Custom sleek scrollbar */
   ::-webkit-scrollbar {
     width: 6px;

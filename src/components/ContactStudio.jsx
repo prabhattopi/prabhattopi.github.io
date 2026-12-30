@@ -6,7 +6,8 @@ import { GitHubMark, LinkedInMark, DevpostMark, LeetCodeMark, PayPalMark } from 
 
 export default function ContactStudio() {
   const [form, setForm] = useState({ name: '', email: '', message: '' });
-  const [status, setStatus] = useState('idle'); // idle | sending | sent | error
+  const [status, setStatus] = useState('idle'); // idle | sending | sent | activation | error
+  const [feedback, setFeedback] = useState('');
   const [copied, setCopied] = useState(false);
 
   const copyEmail = async () => {
@@ -24,6 +25,7 @@ export default function ContactStudio() {
   const handleSubmit = async (e) => {
     e.preventDefault();
     setStatus('sending');
+    setFeedback('');
     try {
       const res = await fetch(`https://formsubmit.co/ajax/${PROFILE.email}`, {
         method: 'POST',
@@ -41,7 +43,16 @@ export default function ContactStudio() {
         }),
       });
       const data = await res.json().catch(() => ({}));
-      if (!res.ok || data.success === 'false') throw new Error('send failed');
+      const msg = String(data.message || '');
+      if (data.success === 'false' || msg.toLowerCase().includes('activat')) {
+        setStatus('activation');
+        setFeedback(
+          msg ||
+            `One-time step: open ${PROFILE.email} (check Spam too) and click "Activate Form". After that, every message lands straight in your inbox!`
+        );
+        return;
+      }
+      if (!res.ok) throw new Error(msg || 'send failed');
       setStatus('sent');
       setForm({ name: '', email: '', message: '' });
       setTimeout(() => setStatus('idle'), 5500);
@@ -178,13 +189,18 @@ export default function ContactStudio() {
               ) : (
                 <>
                   <Send className="h-4 w-4" />
-                  <span>{status === 'sending' ? 'Sending to inbox...' : 'Send Message Free'}</span>
+                  <span>{status === 'sending' ? 'Sending...' : 'Send Message'}</span>
                 </>
               )}
             </button>
+            {status === 'activation' && (
+              <div className="rounded-2xl border border-cyan-400/30 bg-cyan-400/10 px-4 py-3 text-xs leading-relaxed text-cyan-100">
+                <strong className="text-cyan-300">Almost done!</strong> {feedback}
+              </div>
+            )}
             {status === 'error' && (
               <div className="flex items-center justify-between gap-2 rounded-2xl border border-amber-400/25 bg-amber-400/10 px-3.5 py-2 text-xs text-amber-200">
-                <span>Network blocked form — open your mail app instead:</span>
+                <span>Couldn&apos;t send automatically — open your mail app:</span>
                 <a href={mailtoFallback} className="inline-flex shrink-0 items-center gap-1 font-semibold underline">
                   <span>Email</span>
                   <ExternalLink className="h-3 w-3" />
